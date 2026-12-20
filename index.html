@@ -23,8 +23,7 @@
     <li><a href="About.html">About</a></li>
     <li><a href="contact.html">Contact</a></li>
   </ul>
-  <a href="https://wa.me/2348119994558?text=Hi%2c%20I%27d%20like%20to%20place%20an%20Order" class="order-btn" target="_blank">
-    <i class="fa-brands fa-whatsapp"></i>Order Now</a>
+  <a href="#" class="order-btn open-order"><i class="fa-brands fa-whatsapp"></i> Order Now</a>
 </nav>
  
 <section class="hero" id="home">
@@ -87,6 +86,64 @@
   <div id="page-loader" class="page-loader">
   <div class="loader-spinner"></div>
   <p>Loading sweetness...</p>
+</div>
+  <div class="order-overlay" id="orderOverlay">
+  <form class="order-card" id="orderForm">
+    <button type="button" class="order-close" id="orderClose">&times;</button>
+    <h2>Place Your Order</h2>
+    <p class="order-sub">Fill this in and we'll continue on WhatsApp.</p>
+
+    <label for="name">YOUR NAME</label>
+    <input type="text" id="name" placeholder="e.g. Amina" required>
+
+    <label for="type">WHAT DO YOU WANT?</label>
+    <select id="type" required>
+      <option value="">Select type</option>
+      <option>Birthday Cake</option>
+      <option>Wedding Cake</option>
+      <option>Can Cake</option>
+      <option>Cupcakes</option>
+      <option>Cookies</option>
+      <option>Surprise Box</option>
+      <option>Custom Cake</option>
+    </select>
+
+    <label for="flavour">FLAVOUR</label>
+    <select id="flavour">
+      <option value="">Select flavour</option>
+      <option>Vanilla</option>
+      <option>Chocolate</option>
+      <option>Strawberry</option>
+      <option>Red velvet</option>
+      <option>Marble</option>
+      <option>Cookies n cream</option>
+      <option>Carrot</option>
+      <option>Coconut</option>
+      <option>Lemon</option>
+      <option>Lemon blueberry</option>
+    </select>
+
+    <label for="size">SIZE AND LAYERS</label>
+    <input type="text" id="size" placeholder="e.g. 8-inch, 2 layers">
+
+    <label for="date">DATE NEEDED</label>
+    <input type="date" id="date" required>
+
+    <label for="delivery">DELIVERY OR PICKUP</label>
+    <select id="delivery" required>
+      <option value="">Select one</option>
+      <option>Pickup</option>
+      <option>Delivery</option>
+    </select>
+
+    <label for="notes">ANYTHING ELSE? (OPTIONAL)</label>
+    <textarea id="notes" rows="3" placeholder="Writing on the cake, colours, design idea..."></textarea>
+
+    <button type="submit" class="send-btn">
+      <i class="fa-brands fa-whatsapp"></i> Send via WhatsApp
+    </button>
+    <p class="order-note">Your final price depends on the design, flavour and size you choose.</p>
+  </form>
 </div>
 </body>
 </html>
